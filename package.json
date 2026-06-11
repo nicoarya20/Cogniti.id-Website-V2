@@ -32,7 +32,7 @@
     "@modelcontextprotocol/sdk": "^1.29.0",
     "@monaco-editor/react": "^4.7.0",
     "@prisma/adapter-pg": "^7.8.0",
-    "@prisma/client": "7",
+    "@prisma/client": "^7.8.0",
     "@tanstack/react-query": "^5.95.2",
     "@tanstack/react-router": "^1.168.10",
     "@xyflow/react": "^12.10.2",
@@ -54,7 +54,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "@vitejs/plugin-react": "^6.0.1",
-    "prisma": "7",
+    "prisma": "^7.8.0",
     "typescript": "^6.0.2",
     "vite": "^8.0.3"
   }
